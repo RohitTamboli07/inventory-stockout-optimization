@@ -1,0 +1,11 @@
+purchase_order_id,product_id,order_date,order_qty,received_date,warehouse,status
+1,1,2026-06-01,120,2026-06-08,WH1,Received
+2,5,2026-06-02,100,2026-06-10,WH2,Received
+3,12,2026-06-05,80,2026-06-13,WH3,Pending
+4,34,2026-06-06,150,2026-06-14,WH1,Received
+5,73,2026-06-10,200,2026-06-19,WH2,Pending
+6,142,2026-06-12,90,2026-06-20,WH3,Received
+7,211,2026-06-15,110,2026-06-23,WH1,Received
+8,322,2026-06-18,60,2026-06-26,WH2,Pending
+9,443,2026-06-20,130,2026-06-28,WH3,Received
+10,499,2026-06-25,140,2026-07-03,WH1,Pending
